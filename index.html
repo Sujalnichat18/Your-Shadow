@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Your Shadow — Premium Digital Marketing Agency</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link rel="stylesheet" href="css\style.css">
+</head>
+
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ── NAVBAR ── -->
+<nav class="navbar-custom" id="navbar">
+  <div class="container d-flex align-items-center justify-content-between">
+    <a href="#" class="nav-logo">
+    <span class="nav-logo-text">Your <span>Shadow</span></span>
+    </a>
+    <ul class="nav-links mb-0">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Clients</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+    </ul>
+    <a href="#contact" class="btn-nav d-none d-md-inline-flex">Get Proposal</a>
+  </div>
+</nav>
+
+<!-- ── HERO ── -->
+<section class="hero" id="home">
+  <div class="hero-bg-line"></div>
+  <div class="hero-bg-line2"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-ornament"></div>
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <div class="hero-eyebrow">
+          <div class="hero-eyebrow-line"></div>
+          <span>Premium Digital Marketing</span>
+        </div>
+        <h1>
+          We Are<br/>
+          Your <em>Shadow</em><br/>
+          in <span class="stroke">Growth.</span>
+        </h1>
+        <p class="hero-sub">
+          From cinematic brand shoots and influencer campaigns to AI-powered lead generation — we stay behind every brand that dares to dominate.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="btn-gold">Explore Our Work <i class="bi bi-arrow-up-right"></i></a>
+          <a href="#contact" class="btn-ghost">Get Free Audit <i class="bi bi-arrow-right"></i></a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="stat-num">120<span>+</span></div>
+            <div class="stat-label">Brands Elevated</div>
+          </div>
+          <div>
+            <div class="stat-num">4.9<span>×</span></div>
+            <div class="stat-label">Average ROI</div>
+          </div>
+          <div>
+            <div class="stat-num">98<span>%</span></div>
+            <div class="stat-label">Client Retention</div>
+          </div>
+          <div>
+            <div class="stat-num">5<span>+</span></div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="card-logo-wrap">
+              <img src="data:image/jpeg;base64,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" alt="logo" style="width:22px;filter:brightness(10) sepia(1) saturate(1.5);"/>
+              <span style="font-family:var(--font-display);font-size:0.85rem;letter-spacing:0.06em;">Your Shadow</span>
+            </div>
+            <div class="card-metric">+312%</div>
+            <div class="card-metric-label">Instagram reach — Q4 2024</div>
+            <div class="card-bar"><div class="card-bar-fill"></div></div>
+            <div class="d-flex justify-content-between mt-2">
+              <span style="font-size:0.68rem;color:rgba(245,240,232,0.3);">Target: 100%</span>
+              <span style="font-size:0.68rem;color:var(--gold-light);">↑ 82% achieved</span>
+            </div>
+          </div>
+          <div class="card-mini top">
+            <div style="font-size:0.68rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--gold-dark);margin-bottom:0.4rem;">Lead Generation</div>
+            <div class="card-mini-val">2.4K <span>leads</span></div>
+            <div class="card-mini-lab">In 30 days</div>
+          </div>
+          <div class="card-mini bot">
+            <div style="font-size:0.68rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--gold-dark);margin-bottom:0.4rem;">Booking Rate</div>
+            <div class="card-mini-val">↑<span>68%</span></div>
+            <div class="card-mini-lab">Direct Bookings</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── MARQUEE ── -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="mitem">Instagram Management</span>
+    <span class="mitem">Lead Generation</span>
+    <span class="mitem">Brand Shoots</span>
+    <span class="mitem">Cinematic 4K Production</span>
+    <span class="mitem">WhatsApp Automation</span>
+    <span class="mitem">Influencer Marketing</span>
+    <span class="mitem">Google Business</span>
+    <span class="mitem">Luxury Positioning</span>
+    <span class="mitem">Festival Campaigns</span>
+    <span class="mitem">Reputation Management</span>
+    <span class="mitem">Instagram Management</span>
+    <span class="mitem">Lead Generation</span>
+    <span class="mitem">Brand Shoots</span>
+    <span class="mitem">Cinematic 4K Production</span>
+    <span class="mitem">WhatsApp Automation</span>
+    <span class="mitem">Influencer Marketing</span>
+    <span class="mitem">Google Business</span>
+    <span class="mitem">Luxury Positioning</span>
+    <span class="mitem">Festival Campaigns</span>
+    <span class="mitem">Reputation Management</span>
+  </div>
+</div>
+
+<!-- ── SERVICES ── -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col-lg-5 reveal">
+        <div class="sec-eyebrow"><div class="sec-eyebrow-line"></div><span>What We Do</span></div>
+        <h2 class="sec-title">Every service,<br/><em>precision-crafted</em></h2>
+      </div>
+      <div class="col-lg-6 offset-lg-1 d-flex align-items-end reveal d2">
+        <p class="sec-sub">We go beyond posting content. We engineer presence, automate growth, and create visuals that stop the scroll — for brands that refuse to be ordinary.</p>
+      </div>
+    </div>
+
+    <div class="svc-grid reveal d1">
+
+      <!-- Social Media -->
+      <div class="svc-card">
+        <div class="svc-num">01 — Social Media</div>
+        <div class="svc-icon"><i class="bi bi-instagram"></i></div>
+        <div class="svc-title">Instagram & Facebook Management</div>
+        <p class="svc-desc">Full-service management — content creation, scheduling, engagement, stories, reels and community building that builds loyal audiences.</p>
+        <span class="svc-tag">Content Planning Included</span>
+      </div>
+
+      <!-- Lead Generation -->
+      <div class="svc-card">
+        <div class="svc-num">02 — Performance</div>
+        <div class="svc-icon"><i class="bi bi-bar-chart-line"></i></div>
+        <div class="svc-title">Lead Generation Campaigns</div>
+        <p class="svc-desc">Data-driven Meta & Google ad campaigns built to generate high-quality, conversion-ready leads for your business at scale.</p>
+        <span class="svc-tag">Direct Booking Strategy</span>
+      </div>
+
+      <!-- WhatsApp Automation -->
+      <div class="svc-card">
+        <div class="svc-num">03 — Automation</div>
+        <div class="svc-icon"><i class="bi bi-whatsapp"></i></div>
+        <div class="svc-title">WhatsApp Automation & Response System</div>
+        <p class="svc-desc">Intelligent WhatsApp flows that qualify leads, send instant responses, and nurture prospects 24/7 — without a single manual reply.</p>
+        <span class="svc-tag">AI-Powered</span>
+      </div>
+
+      <!-- Brand Shoot -->
+      <div class="svc-card">
+        <div class="svc-num">04 — Production</div>
+        <div class="svc-icon"><i class="bi bi-camera2"></i></div>
+        <div class="svc-title">Premium Brand Shoot</div>
+        <p class="svc-desc">Luxury editorial shoots with professional models, art direction, and post-production that positions your brand at the very top of its market.</p>
+        <span class="svc-tag">Cinematic 4K Video</span>
+      </div>
+
+      <!-- Luxury Positioning -->
+      <div class="svc-card">
+        <div class="svc-num">05 — Strategy</div>
+        <div class="svc-icon"><i class="bi bi-gem"></i></div>
+        <div class="svc-title">Luxury Brand Positioning</div>
+        <p class="svc-desc">Strategic brand identity work that elevates perception — messaging architecture, visual language, and market positioning for premium clientele.</p>
+        <span class="svc-tag">Influencer Marketing</span>
+      </div>
+
+      <!-- Hospitality / Events -->
+      <div class="svc-card">
+        <div class="svc-num">06 — Campaigns</div>
+        <div class="svc-icon"><i class="bi bi-calendar-event"></i></div>
+        <div class="svc-title">Festival & Corporate Campaign Planning</div>
+        <p class="svc-desc">High-impact seasonal campaigns, corporate event funnels, and direct booking strategies that reduce OTA dependency for hospitality brands.</p>
+        <span class="svc-tag">Event Lead Funnel</span>
+      </div>
+
+      <!-- Google Presence -->
+      <div class="svc-card">
+        <div class="svc-num">07 — Google</div>
+        <div class="svc-icon"><i class="bi bi-search"></i></div>
+        <div class="svc-title">Google Business Profile Optimization</div>
+        <p class="svc-desc">Complete GBP setup, keyword optimization, category strategy and content updates that push your business to the top of Google Maps results.</p>
+        <span class="svc-tag">Maps Ranking</span>
+      </div>
+
+      <!-- Reputation -->
+      <div class="svc-card">
+        <div class="svc-num">08 — Reputation</div>
+        <div class="svc-icon"><i class="bi bi-star-half"></i></div>
+        <div class="svc-title">Review Management & Reputation Growth</div>
+        <p class="svc-desc">Proactive review generation, response strategies, and reputation monitoring that builds trust and drives organic discovery across Google and social.</p>
+        <span class="svc-tag">Local SEO</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── WORK ── -->
+<section class="work" id="work">
+  <div class="container">
+    <div class="row mb-5 align-items-end">
+      <div class="col-lg-5 reveal">
+        <div class="sec-eyebrow"><div class="sec-eyebrow-line"></div><span>Our Clients</span></div>
+        <h2 class="sec-title">Brands we've<br/><em>transformed</em></h2>
+      </div>
+      <div class="col-lg-4 offset-lg-3 reveal d2 text-lg-end">
+        <a href="#contact" class="btn-ghost">View All Work <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="row g-1">
+      <div class="col-md-6 col-lg-4 reveal d1">
+        <div class="work-card">
+          <div class="work-industry">Hospitality · Social Media</div>
+          <div class="work-title">Luxury Resort, Amravati</div>
+          <div class="work-divider"></div>
+          <div class="work-result">Instagram followers <strong>0 → 18,000</strong> in 4 months. Direct booking revenue up <strong>+68%</strong>, reducing OTA dependency significantly.</div>
+          <div class="mt-3">
+            <span class="result-pill">Lead Gen Campaign</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal d2">
+        <div class="work-card">
+          <div class="work-industry">Restaurant Chain · Brand Production</div>
+          <div class="work-title">Premium Dining Brand</div>
+          <div class="work-divider"></div>
+          <div class="work-result">Cinematic 4K shoot + influencer campaign drove <strong>3× footfall</strong> over 60 days. Social engagement rate jumped to <strong>9.2%</strong>.</div>
+          <div class="mt-3">
+            <span class="result-pill">Influencer Strategy</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal d3">
+        <div class="work-card">
+          <div class="work-industry">Real Estate · WhatsApp Automation</div>
+          <div class="work-title">Property Developer, Amravati</div>
+          <div class="work-divider"></div>
+          <div class="work-result">WhatsApp bot handled <strong>2,400 leads/month</strong> with 94% response rate. Cost-per-qualified-lead reduced by <strong>54%</strong>.</div>
+          <div class="mt-3">
+            <span class="result-pill">Automation System</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal d1">
+        <div class="work-card">
+          <div class="work-industry">Service Provider Compines</div>
+          <div class="work-title">Product Based Servies </div>
+          <div class="work-divider"></div>
+          <div class="work-result">Full luxury repositioning — brand shoot, Instagram relaunch, and Google strategy pushed them to <strong>#1 in local maps</strong> for 12 keywords.</div>
+          <div class="mt-3">
+            <span class="result-pill">Brand Shoot</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal d2">
+        <div class="work-card">
+          <div class="work-industry">Event Venue · Festival Campaigns</div>
+          <div class="work-title">Banquet & Wedding Venue</div>
+          <div class="work-divider"></div>
+          <div class="work-result">Festival campaign planning for Diwali + New Year filled <strong>100% venue capacity</strong>. Corporate lead funnel generated 180 qualified inquiries.</div>
+          <div class="mt-3">
+            <span class="result-pill">Event Funnel</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal d3">
+        <div class="work-card">
+          <div class="work-industry">Wellness & Spa · Google & Reviews</div>
+          <div class="work-title">Luxury Wellness Centre</div>
+          <div class="work-divider"></div>
+          <div class="work-result">From 12 to <strong>340+ Google reviews</strong> in 90 days. Maps ranking moved from page 4 to <strong>top 3 results</strong> for all target keywords. Sales Increased.</div>
+          <div class="mt-3">
+            <span class="result-pill">Reputation Growth</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PROCESS ── -->
+<section class="process" id="process">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col-lg-5 reveal">
+        <div class="sec-eyebrow"><div class="sec-eyebrow-line"></div><span>How We Work</span></div>
+        <h2 class="sec-title">A shadow<br/>never <em>misses</em></h2>
+        <p class="sec-sub mt-3">We operate with the precision of a shadow — quiet, constant, and always one step ahead for your brand.</p>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-lg-8 reveal d1">
+        <div class="process-step">
+          <div class="step-num">01</div>
+          <div>
+            <div class="step-title">Discovery & Deep Audit</div>
+            <div class="step-desc">We study your brand, market, competitors, and current digital footprint before spending a single rupee. Our 360° audit reveals exactly where growth is being left on the table.</div>
+          </div>
+        </div>
+        <div class="process-step reveal d2">
+          <div class="step-num">02</div>
+          <div>
+            <div class="step-title">Custom Strategy Roadmap</div>
+            <div class="step-desc">A 90-day growth blueprint tailored to your industry — covering content calendar, ad strategy, lead funnels, automation setup, and production schedule with clear KPIs.</div>
+          </div>
+        </div>
+        <div class="process-step reveal d3">
+          <div class="step-num">03</div>
+          <div>
+            <div class="step-title">Execute & Produce</div>
+            <div class="step-desc">Our team shoots, edits, designs, runs campaigns, deploys WhatsApp automation, and manages your entire digital presence — all under one roof, on brand, on time.</div>
+          </div>
+        </div>
+        <div class="process-step reveal d4">
+          <div class="step-num">04</div>
+          <div>
+            <div class="step-title">Measure, Optimise & Report</div>
+            <div class="step-desc">Weekly performance dashboards, monthly strategy reviews, and continuous A/B testing compound your results every single month. Transparency is non-negotiable.</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 d-none d-lg-flex align-items-center justify-content-center reveal d2">
+        <div style="text-align:center;opacity:0.15;">
+          <div style="font-family:var(--font-display);font-size:11rem;font-weight:700;color:var(--gold);line-height:1;">YS</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ── -->
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="sec-eyebrow justify-content-center"><div class="sec-eyebrow-line"></div><span>Client Words</span><div class="sec-eyebrow-line"></div></div>
+      <h2 class="sec-title">What they say<br/>about their <em>shadow</em></h2>
+    </div>
+    <div class="row g-1">
+      <div class="col-md-6 col-lg-4 reveal d1">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <div class="testi-quote">"</div>
+          <p class="testi-text">Your Shadow transformed our resort's entire digital presence. In 4 months we went from zero followers to a fully booked season. The direct bookings alone covered their fee 10 times over.</p>
+          <div class="testi-author">
+            <div class="testi-av av1">RK</div>
+            <div>
+              <div class="testi-name">Akash Fuladi</div>
+              <div class="testi-role">Owner, Amravati Resort</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal d2">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <div class="testi-quote">"</div>
+          <p class="testi-text">The cinematic shoot they produced for us was beyond anything we imagined. Clients now comment that they chose us specifically because of how premium our Instagram looks. That's the power of great visual marketing.</p>
+          <div class="testi-author">
+            <div class="testi-av av2">PM</div>
+            <div>
+              <div class="testi-name">ashish Pete</div>
+              <div class="testi-role">Director, Rupram Agencies</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal d3">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <div class="testi-quote">"</div>
+          <p class="testi-text">WhatsApp automation was a game changer. We went from missing leads to responding instantly at 2 AM. Our closing rate went from 18% to 46% in just 60 days. Your Shadow thinks of everything.</p>
+          <div class="testi-author">
+            <div class="testi-av av3">AS</div>
+            <div>
+              <div class="testi-name">Abhishekh Kalmegh</div>
+              <div class="testi-role">Green Globe Technologies</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA ── -->
+<section class="cta-sec" id="contact">
+  <div class="container">
+    <div class="cta-inner reveal">
+      <div class="cta-corner">YS</div>
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="sec-eyebrow"><div class="sec-eyebrow-line"></div><span>Let's Begin</span></div>
+          <h2 class="cta-title">Ready to have<br/>your own <em>shadow?</em></h2>
+          <p class="cta-sub">Get a free brand audit and 30-minute strategy call — tailored to your industry, your goals, and your budget.</p>
+          <form class="cta-form" onsubmit="handleSubmit(event)">
+            <input type="email" class="cta-input" placeholder="Your email address" required/>
+            <button type="submit" class="btn-gold">Get Free Audit <i class="bi bi-arrow-right"></i></button>
+          </form>
+          <p style="font-size:0.72rem;color:rgba(245,240,232,0.25);margin-top:1rem;">No spam. We'll reach out within 24 hours.</p>
+        </div>
+        <div class="col-lg-5 offset-lg-1 d-none d-lg-flex flex-column justify-content-center">
+          <div class="gold-divider"><div class="gold-divider-line"></div><div class="gold-divider-diamond"></div><div class="gold-divider-line"></div></div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border-faint);">
+            <div style="background:var(--black3);padding:1.5rem;">
+              <div style="font-family:var(--font-display);font-size:1.8rem;font-weight:700;color:var(--gold);">120+</div>
+              <div style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.1em;color:rgba(245,240,232,0.35);margin-top:0.25rem;">Brands Served</div>
+            </div>
+            <div style="background:var(--black3);padding:1.5rem;">
+              <div style="font-family:var(--font-display);font-size:1.8rem;font-weight:700;color:var(--gold);">4.9×</div>
+              <div style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.1em;color:rgba(245,240,232,0.35);margin-top:0.25rem;">Avg. ROI</div>
+            </div>
+            <div style="background:var(--black3);padding:1.5rem;">
+              <div style="font-family:var(--font-display);font-size:1.8rem;font-weight:700;color:var(--gold);">98%</div>
+              <div style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.1em;color:rgba(245,240,232,0.35);margin-top:0.25rem;">Retention Rate</div>
+            </div>
+            <div style="background:var(--black3);padding:1.5rem;">
+              <div style="font-family:var(--font-display);font-size:1.8rem;font-weight:700;color:var(--gold);">24hr</div>
+              <div style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.1em;color:rgba(245,240,232,0.35);margin-top:0.25rem;">Response Time</div>
+            </div>
+          </div>
+          <div class="gold-divider"><div class="gold-divider-line"></div><div class="gold-divider-diamond"></div><div class="gold-divider-line"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── */-->
+<footer>
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <div class="footer-logo">
+          <span class="footer-logo-text">Your <span>Shadow</span></span>
+        </div>
+        <p class="footer-desc">Premium digital marketing agency specializing in luxury brand positioning, social media, lead generation, and cinematic content production.</p>
+        <p class="footer-desc mt-2" style="color:var(--gold-dark);">Amravati, Maharashtra, India</p>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="fh">Services</div>
+        <ul class="fl">
+          <li><a href="#">Social Media</a></li>
+          <li><a href="#">Lead Generation</a></li>
+          <li><a href="#">WhatsApp Automation</a></li>
+          <li><a href="#">Brand Shoots</a></li>
+          <li><a href="#">4K Video Production</a></li>
+          <li><a href="#">Google & Maps</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="fh">Industries</div>
+        <ul class="fl">
+          <li><a href="#">Hospitality</a></li>
+          <li><a href="#">Real Estate</a></li>
+          <li><a href="#">Retail & Jewellery</a></li>
+          <li><a href="#">Restaurants</a></li>
+          <li><a href="#">Events & Weddings</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3">
+        <div class="fh">Connect</div>
+        <ul class="fl">
+          <li><a href="mailto:yourshadow.connect@gmail.com">yourshadow.connect@gmail.com</a></li>
+          <li><a href="tel:+919876543210">+91 93223 75799</a></li>
+          <li><a href="#">Amravati, Maharashtra</a></li>
+        </ul>
+        <div class="socials mt-3">
+          <a href="https://www.instagram.com/officialyourshadow/" target="_blank" class="soc"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="soc"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="soc"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="soc"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 Your Shadow. All rights reserved.</div>
+      <div class="footer-copy" style="color:rgba(245,240,232,0.15);">Crafted with precision</div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js\main.js"></script>
+
+</body>
+</html>
